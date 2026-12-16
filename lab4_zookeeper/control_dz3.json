@@ -1,0 +1,20 @@
+{
+  "k": 2,
+  "source": "it_vacancies_2024.csv",
+  "bytes": 847619384,
+  "rows": 229388,
+  "blocks": 13,
+  "control": "K=2: стеков 30,224, вхождений вакансий 231,925, зарплат 143,228, сумма медиан 82,114,972.0",
+  "shuffle_bytes": 16721943,
+  "dz3_run": "20261019-141101-bc808d",
+  "parts_sha256": [
+    "9b5baf5c45da0a6369d37f35d28e7c3639b66ab8df2bf564c1916184386ccd9f",
+    "9ce2a9232b776dd44e6a9e52a6d01602ad02dec8aec4efc46a73696eb1e75d7e",
+    "6d020cc354f4f67e441efe080272e34c68988921ba4172bf162bb27d643f0859",
+    "9c1a770658abda95ed1d1cdd520d86b2bd6328016a0f5b7851cb4cda1098d832",
+    "5c0bf3b84c0cf42214b906df475e70877e675cb2d2e08146dbb67afb39a5ec54",
+    "e266aba0c8c4d5f85db8ce54c1ac8822bc6b4515327253ee5d987b33b8444f30",
+    "3abdf17430188c2d3ad397da895a5110764ab07a499007505e44e4a499b57b5f",
+    "ebb316d9b24dd9afb02c097174789e5c0c4fff17fef1a01c2f23e0b57c76c29f"
+  ]
+}

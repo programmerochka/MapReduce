@@ -1,0 +1,36 @@
+Оба сервера запущены снова
+2026-12-16 16:20:13
+
+> docker compose start zoo3 zoo1
+ Container lab4-zookeeper-zoo1-1  Starting
+ Container lab4-zookeeper-zoo3-1  Starting
+ Container lab4-zookeeper-zoo1-1  Started
+ Container lab4-zookeeper-zoo3-1  Started
+[код возврата 0]
+
+> docker compose exec -T zoo1 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2181. Client address: localhost. Client SSL: false.
+Mode: follower
+[код возврата 0]
+
+> docker compose exec -T zoo2 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2182. Client address: localhost. Client SSL: false.
+Mode: leader
+[код возврата 0]
+
+> docker compose exec -T zoo3 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2183. Client address: localhost. Client SSL: false.
+Mode: follower
+[код возврата 0]
+
+> docker compose exec -T zoo3 zkCli.sh -server zoo3:2183 get /lab4-quorum
+Connecting to zoo3:2183
+two-of-three
+[код возврата 0]
+

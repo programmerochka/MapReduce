@@ -1,0 +1,41 @@
+name: lab4-zookeeper
+
+services:
+  zoo1:
+    image: zookeeper:3.9.6
+    hostname: zoo1
+    environment:
+      ZOO_MY_ID: 1
+      ZOO_DATA_DIR: /data/zoo1
+    ports:
+      - "127.0.0.1:2181:2181"
+    volumes:
+      - ./conf/zoo1/zoo.cfg:/conf/zoo.cfg:ro
+      - zoo1-data:/data/zoo1
+  zoo2:
+    image: zookeeper:3.9.6
+    hostname: zoo2
+    environment:
+      ZOO_MY_ID: 2
+      ZOO_DATA_DIR: /data/zoo2
+    ports:
+      - "127.0.0.1:2182:2182"
+    volumes:
+      - ./conf/zoo2/zoo.cfg:/conf/zoo.cfg:ro
+      - zoo2-data:/data/zoo2
+  zoo3:
+    image: zookeeper:3.9.6
+    hostname: zoo3
+    environment:
+      ZOO_MY_ID: 3
+      ZOO_DATA_DIR: /data/zoo3
+    ports:
+      - "127.0.0.1:2183:2183"
+    volumes:
+      - ./conf/zoo3/zoo.cfg:/conf/zoo.cfg:ro
+      - zoo3-data:/data/zoo3
+
+volumes:
+  zoo1-data:
+  zoo2-data:
+  zoo3-data:

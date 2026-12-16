@@ -1,0 +1,25 @@
+{
+  "run": "20261216-162142-fencing",
+  "fencing": true,
+  "paused_at": "2026-12-16T16:21:47.992",
+  "failover_seconds": 9.98,
+  "pause_seconds": 40.0,
+  "blocks_saved_before_pause": 4,
+  "pointer_before_resume": {
+    "author": "B",
+    "version": 1
+  },
+  "pointer": {
+    "author": "B",
+    "epoch": 2,
+    "version": 1
+  },
+  "current_epoch": 2,
+  "control_a": "K=2: стеков 30,224, вхождений вакансий 231,925, зарплат 143,228, сумма медиан 82,114,972.0",
+  "control_b": "K=2: стеков 30,224, вхождений вакансий 231,925, зарплат 143,228, сумма медиан 82,114,972.0",
+  "control_matches_dz3": true,
+  "parts_match_dz3": true,
+  "shuffle_matches_dz3": true,
+  "old_leader_rejected": true,
+  "passed": true
+}

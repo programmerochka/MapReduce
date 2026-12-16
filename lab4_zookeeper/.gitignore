@@ -1,0 +1,7 @@
+work/
+__pycache__/
+!logs/
+!logs/*.log
+!logs/*.json
+!outputs/
+!outputs/*.txt

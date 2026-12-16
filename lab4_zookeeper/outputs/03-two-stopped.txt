@@ -1,0 +1,33 @@
+Остановлены два сервера, zoo3 и zoo1
+2026-12-16 16:20:00
+
+> docker compose stop zoo1
+ Container lab4-zookeeper-zoo1-1  Stopping
+ Container lab4-zookeeper-zoo1-1  Stopped
+[код возврата 0]
+
+> docker compose ps -a
+NAME                    IMAGE             COMMAND                  SERVICE   CREATED          STATUS                        PORTS
+lab4-zookeeper-zoo1-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo1      28 seconds ago   Exited (143) 12 seconds ago
+lab4-zookeeper-zoo2-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo2      28 seconds ago   Up 27 seconds                 127.0.0.1:2182->2182/tcp
+lab4-zookeeper-zoo3-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo3      28 seconds ago   Exited (143) 16 seconds ago
+[код возврата 0]
+
+> docker compose exec -T zoo2 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2182. Client address: localhost. Client SSL: false.
+Error contacting service. It is probably not running.
+[код возврата 1]
+
+> docker compose exec -T zoo2 timeout 20 zkCli.sh -server zoo2:2182 get /lab4-quorum
+Connecting to zoo2:2182
+org.apache.zookeeper.ClientCnxn$EndOfStreamException: Unable to read additional data from server sessionid 0x0, likely server has closed socket
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doIO(ClientCnxnSocketNIO.java:77)
+	at org.apache.zookeeper.ClientCnxnSocketNIO.doTransport(ClientCnxnSocketNIO.java:356)
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1290)
+KeeperErrorCode = ConnectionLoss for /lab4-quorum
+[код возврата 1]
+
+Запрос не выполнен: у одного сервера из трёх нет кворума
+

@@ -1,0 +1,41 @@
+Остановлен один сервер, лидер zoo3
+2026-12-16 16:19:55
+
+> docker compose stop zoo3
+ Container lab4-zookeeper-zoo3-1  Stopping
+ Container lab4-zookeeper-zoo3-1  Stopped
+[код возврата 0]
+
+Ансамбль снова отвечает, проверка заняла 1.1 с
+
+> docker compose ps -a
+NAME                    IMAGE             COMMAND                  SERVICE   CREATED          STATUS                      PORTS
+lab4-zookeeper-zoo1-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo1      13 seconds ago   Up 12 seconds               127.0.0.1:2181->2181/tcp
+lab4-zookeeper-zoo2-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo2      13 seconds ago   Up 12 seconds               127.0.0.1:2182->2182/tcp
+lab4-zookeeper-zoo3-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo3      13 seconds ago   Exited (143) 1 second ago
+[код возврата 0]
+
+> docker compose exec -T zoo1 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2181. Client address: localhost. Client SSL: false.
+Mode: follower
+[код возврата 0]
+
+> docker compose exec -T zoo2 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2182. Client address: localhost. Client SSL: false.
+Mode: leader
+[код возврата 0]
+
+> docker compose exec -T zoo1 zkCli.sh -server zoo1:2181 create /lab4-quorum two-of-three
+Connecting to zoo1:2181
+Created /lab4-quorum
+[код возврата 0]
+
+> docker compose exec -T zoo2 zkCli.sh -server zoo2:2182 get /lab4-quorum
+Connecting to zoo2:2182
+two-of-three
+[код возврата 0]
+

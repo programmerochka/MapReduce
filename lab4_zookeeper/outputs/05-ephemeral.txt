@@ -1,0 +1,36 @@
+Эфемерный узел
+2026-12-16 16:20:20
+
+Окно 2 > docker compose exec -T zoo1 zkCli.sh -server zoo1:2181
+Окно 2 > create -e /lab4-ephemeral second-window
+
+Окно 1, сессия второго окна открыта:
+> docker compose exec -T zoo2 zkCli.sh -server zoo2:2182 get -s /lab4-ephemeral
+Connecting to zoo2:2182
+second-window
+cZxid = 0x300000004
+ctime = Wed Dec 16 13:20:21 UTC 2026
+mZxid = 0x300000004
+mtime = Wed Dec 16 13:20:21 UTC 2026
+pZxid = 0x300000004
+cversion = 0
+dataVersion = 0
+aclVersion = 0
+ephemeralOwner = 0x100000766550000
+dataLength = 13
+numChildren = 0
+[код возврата 0]
+
+Окно 2 закрыто
+
+Окно 1, после закрытия второго окна:
+> docker compose exec -T zoo2 zkCli.sh -server zoo2:2182 get -s /lab4-ephemeral
+Connecting to zoo2:2182
+Node does not exist: /lab4-ephemeral
+[код возврата 1]
+
+> docker compose exec -T zoo2 zkCli.sh -server zoo2:2182 ls /
+Connecting to zoo2:2182
+[lab4-quorum, zookeeper]
+[код возврата 0]
+

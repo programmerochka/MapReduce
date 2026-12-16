@@ -1,0 +1,43 @@
+Роли трёх серверов
+2026-12-16 16:19:50
+
+> docker compose ps -a
+NAME                    IMAGE             COMMAND                  SERVICE   CREATED         STATUS         PORTS
+lab4-zookeeper-zoo1-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo1      7 seconds ago   Up 5 seconds   127.0.0.1:2181->2181/tcp
+lab4-zookeeper-zoo2-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo2      7 seconds ago   Up 5 seconds   127.0.0.1:2182->2182/tcp
+lab4-zookeeper-zoo3-1   zookeeper:3.9.6   "/docker-entrypoint.…"   zoo3      7 seconds ago   Up 5 seconds   127.0.0.1:2183->2183/tcp
+[код возврата 0]
+
+> docker compose exec -T zoo1 cat /data/zoo1/myid
+1
+[код возврата 0]
+
+> docker compose exec -T zoo1 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2181. Client address: localhost. Client SSL: false.
+Mode: follower
+[код возврата 0]
+
+> docker compose exec -T zoo2 cat /data/zoo2/myid
+2
+[код возврата 0]
+
+> docker compose exec -T zoo2 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2182. Client address: localhost. Client SSL: false.
+Mode: follower
+[код возврата 0]
+
+> docker compose exec -T zoo3 cat /data/zoo3/myid
+3
+[код возврата 0]
+
+> docker compose exec -T zoo3 zkServer.sh status
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+Client port found: 2183. Client address: localhost. Client SSL: false.
+Mode: leader
+[код возврата 0]
+
