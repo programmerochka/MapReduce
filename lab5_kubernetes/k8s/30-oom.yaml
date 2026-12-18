@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata: {name: pairs-map-oom, namespace: vacancies-lab5}
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: mapper
+        image: vacancies-lab5:latest
+        imagePullPolicy: IfNotPresent
+        env:
+        - {name: JOB_COMPLETION_INDEX, value: '0'}
+        - {name: S3_ENDPOINT_URL, value: 'http://rustfs:9000'}
+        - {name: AWS_ACCESS_KEY_ID, valueFrom: {secretKeyRef: {name: s3-credentials, key: access-key}}}
+        - {name: AWS_SECRET_ACCESS_KEY, valueFrom: {secretKeyRef: {name: s3-credentials, key: secret-key}}}
+        args: [map, --source, 's3://dataset/it_vacancies_2024.csv', --bucket, dataset, --prefix, lab5-oom]
+        resources:
+          requests: {cpu: 100m, memory: 32Mi}
+          limits: {cpu: '1', memory: 64Mi}

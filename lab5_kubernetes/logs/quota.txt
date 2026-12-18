@@ -1,0 +1,59 @@
+Name:            compute-budget
+Namespace:       vacancies-lab5-quota
+Resource         Used  Hard
+--------         ----  ----
+limits.cpu       0     2
+limits.memory    0     512Mi
+pods             0     2
+requests.cpu     0     1
+requests.memory  0     256Mi
+Name:             over-quota
+Namespace:        vacancies-lab5-quota
+Selector:         batch.kubernetes.io/controller-uid=a6ecb916-13c0-4091-93fb-a75bc57eb7e2
+Labels:           batch.kubernetes.io/controller-uid=a6ecb916-13c0-4091-93fb-a75bc57eb7e2
+                  batch.kubernetes.io/job-name=over-quota
+                  controller-uid=a6ecb916-13c0-4091-93fb-a75bc57eb7e2
+                  job-name=over-quota
+Annotations:      <none>
+Parallelism:      1
+Completions:      1
+Completion Mode:  NonIndexed
+Suspend:          false
+Backoff Limit:    0
+Start Time:       Fri, 18 Dec 2026 15:14:33 +0300
+Pods Statuses:    0 Active (0 Ready) / 0 Succeeded / 0 Failed
+Pod Template:
+  Labels:  batch.kubernetes.io/controller-uid=a6ecb916-13c0-4091-93fb-a75bc57eb7e2
+           batch.kubernetes.io/job-name=over-quota
+           controller-uid=a6ecb916-13c0-4091-93fb-a75bc57eb7e2
+           job-name=over-quota
+  Containers:
+   worker:
+    Image:      vacancies-lab5:latest
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      -c
+      print("quota experiment")
+    Limits:
+      cpu:     1500m
+      memory:  256Mi
+    Requests:
+      cpu:         1500m
+      memory:      128Mi
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type     Reason        Age   From            Message
+  ----     ------        ----  ----            -------
+  Warning  FailedCreate  79s   job-controller  Error creating: pods "over-quota-4gqwc" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  78s   job-controller  Error creating: pods "over-quota-zd72d" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  76s   job-controller  Error creating: pods "over-quota-8fpjz" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  72s   job-controller  Error creating: pods "over-quota-cqrj2" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  64s   job-controller  Error creating: pods "over-quota-m7jmf" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  48s   job-controller  Error creating: pods "over-quota-wkklg" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1
+  Warning  FailedCreate  16s   job-controller  Error creating: pods "over-quota-dkxqx" is forbidden: exceeded quota: compute-budget, requested: requests.cpu=1500m, used: requests.cpu=0, limited: requests.cpu=1

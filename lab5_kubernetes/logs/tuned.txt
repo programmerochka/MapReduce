@@ -1,0 +1,56 @@
+Name:             pairs-map-tuned
+Namespace:        vacancies-lab5
+Selector:         batch.kubernetes.io/controller-uid=d6f391c3-3796-4742-9642-49c0ef6d76d2
+Labels:           batch.kubernetes.io/controller-uid=d6f391c3-3796-4742-9642-49c0ef6d76d2
+                  batch.kubernetes.io/job-name=pairs-map-tuned
+                  controller-uid=d6f391c3-3796-4742-9642-49c0ef6d76d2
+                  job-name=pairs-map-tuned
+Annotations:      <none>
+Parallelism:      1
+Completions:      1
+Completion Mode:  NonIndexed
+Suspend:          false
+Backoff Limit:    0
+Start Time:       Fri, 18 Dec 2026 15:13:07 +0300
+Completed At:     Fri, 18 Dec 2026 15:13:12 +0300
+Duration:         5s
+Pods Statuses:    0 Active (0 Ready) / 1 Succeeded / 0 Failed
+Pod Template:
+  Labels:  batch.kubernetes.io/controller-uid=d6f391c3-3796-4742-9642-49c0ef6d76d2
+           batch.kubernetes.io/job-name=pairs-map-tuned
+           controller-uid=d6f391c3-3796-4742-9642-49c0ef6d76d2
+           job-name=pairs-map-tuned
+  Containers:
+   mapper:
+    Image:      vacancies-lab5:latest
+    Port:       <none>
+    Host Port:  <none>
+    Args:
+      map
+      --source
+      s3://dataset/it_vacancies_2024.csv
+      --bucket
+      dataset
+      --prefix
+      lab5-tuned
+    Limits:
+      cpu:     1
+      memory:  384Mi
+    Requests:
+      cpu:     100m
+      memory:  256Mi
+    Environment:
+      JOB_COMPLETION_INDEX:   0
+      S3_ENDPOINT_URL:        http://rustfs:9000
+      AWS_ACCESS_KEY_ID:      <set to the key 'access-key' in secret 's3-credentials'>  Optional: false
+      AWS_SECRET_ACCESS_KEY:  <set to the key 'secret-key' in secret 's3-credentials'>  Optional: false
+    Mounts:                   <none>
+  Volumes:                    <none>
+  Node-Selectors:             <none>
+  Tolerations:                <none>
+Events:
+  Type    Reason            Age    From            Message
+  ----    ------            ----   ----            -------
+  Normal  SuccessfulCreate  2m45s  job-controller  Created pod: pairs-map-tuned-hdjgt
+  Normal  Completed         2m40s  job-controller  Job completed
+{"phase": "map", "index": 0, "blocks": 13, "records": 16868, "bytes": 1194758, "emitted": 16868, "source_etag": "\"5d93ef0c42e6ce7b734cc44a89c4f228-102\"", "cgroup_memory_peak": 251367424}

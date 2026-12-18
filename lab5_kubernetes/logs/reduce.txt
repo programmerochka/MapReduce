@@ -1,0 +1,8 @@
+[pod/pairs-reduce-5-kmp6n/reducer] {"phase": "reduce", "index": 5, "maps": 13, "result_bytes": 256932, "cgroup_memory_peak": 57790464}
+[pod/pairs-reduce-6-5d2b9/reducer] {"phase": "reduce", "index": 6, "maps": 13, "result_bytes": 259580, "cgroup_memory_peak": 57704448}
+[pod/pairs-reduce-7-l8fmq/reducer] {"phase": "reduce", "index": 7, "maps": 13, "result_bytes": 266337, "cgroup_memory_peak": 58904576}
+[pod/pairs-reduce-0-jgwmz/reducer] {"phase": "reduce", "index": 0, "maps": 13, "result_bytes": 249332, "cgroup_memory_peak": 58040320}
+[pod/pairs-reduce-1-2hgcq/reducer] {"phase": "reduce", "index": 1, "maps": 13, "result_bytes": 264916, "cgroup_memory_peak": 58662912}
+[pod/pairs-reduce-2-9gklk/reducer] {"phase": "reduce", "index": 2, "maps": 13, "result_bytes": 258867, "cgroup_memory_peak": 58048512}
+[pod/pairs-reduce-3-zgwdr/reducer] {"phase": "reduce", "index": 3, "maps": 13, "result_bytes": 257159, "cgroup_memory_peak": 58478592}
+[pod/pairs-reduce-4-fv2pg/reducer] {"phase": "reduce", "index": 4, "maps": 13, "result_bytes": 257809, "cgroup_memory_peak": 57597952}

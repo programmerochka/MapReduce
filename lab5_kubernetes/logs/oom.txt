@@ -1,0 +1,76 @@
+Name:             pairs-map-oom-l5rtd
+Namespace:        vacancies-lab5
+Priority:         0
+Service Account:  default
+Node:             vacancies-lab5-control-plane/172.23.0.2
+Start Time:       Fri, 18 Dec 2026 15:11:21 +0300
+Labels:           batch.kubernetes.io/controller-uid=740bb66c-1cf4-4d11-9b18-5dd6814e52f3
+                  batch.kubernetes.io/job-name=pairs-map-oom
+                  controller-uid=740bb66c-1cf4-4d11-9b18-5dd6814e52f3
+                  job-name=pairs-map-oom
+Annotations:      <none>
+Status:           Failed
+IP:               10.244.0.28
+IPs:
+  IP:           10.244.0.28
+Controlled By:  Job/pairs-map-oom
+Containers:
+  mapper:
+    Container ID:  containerd://17fa474b0f45637d8d61790c698e709eac4c7ab28d3b34359dd2ca3f9678df3e
+    Image:         vacancies-lab5:latest
+    Image ID:      docker.io/library/import-2026-12-18@sha256:37ef6ca236e88c1ea752c2253a91e3cbb171898b7a7b99dc037021d63743e601
+    Port:          <none>
+    Host Port:     <none>
+    Args:
+      map
+      --source
+      s3://dataset/it_vacancies_2024.csv
+      --bucket
+      dataset
+      --prefix
+      lab5-oom
+    State:          Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Fri, 18 Dec 2026 15:11:21 +0300
+      Finished:     Fri, 18 Dec 2026 15:11:22 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     1
+      memory:  64Mi
+    Requests:
+      cpu:     100m
+      memory:  32Mi
+    Environment:
+      JOB_COMPLETION_INDEX:   0
+      S3_ENDPOINT_URL:        http://rustfs:9000
+      AWS_ACCESS_KEY_ID:      <set to the key 'access-key' in secret 's3-credentials'>  Optional: false
+      AWS_SECRET_ACCESS_KEY:  <set to the key 'secret-key' in secret 's3-credentials'>  Optional: false
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-cwp6t (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-cwp6t:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  4m31s  default-scheduler  Successfully assigned vacancies-lab5/pairs-map-oom-l5rtd to vacancies-lab5-control-plane
+  Normal  Pulled     4m31s  kubelet            Container image "vacancies-lab5:latest" already present on machine and can be accessed by the pod
+  Normal  Created    4m31s  kubelet            Container created
+  Normal  Started    4m31s  kubelet            Container started

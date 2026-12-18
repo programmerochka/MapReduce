@@ -1,0 +1,13 @@
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata: {name: lab5-low}
+value: 100
+globalDefault: false
+description: Low priority experiment
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata: {name: lab5-high}
+value: 1000
+globalDefault: false
+description: High priority experiment

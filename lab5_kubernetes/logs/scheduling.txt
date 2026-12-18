@@ -1,0 +1,68 @@
+Name:                 cpu-waiter
+Namespace:            vacancies-lab5
+Priority:             100
+Priority Class Name:  lab5-low
+Service Account:      default
+Node:                 vacancies-lab5-control-plane/172.23.0.2
+Start Time:           Fri, 18 Dec 2026 15:14:11 +0300
+Labels:               <none>
+Annotations:          <none>
+Status:               Running
+IP:                   10.244.0.32
+IPs:
+  IP:  10.244.0.32
+Containers:
+  wait:
+    Container ID:  containerd://2af3b2d9aa433c2784c11603964ca830ef1b8368e24239ff42f77b42d655e7ea
+    Image:         vacancies-lab5:latest
+    Image ID:      docker.io/library/import-2026-12-18@sha256:37ef6ca236e88c1ea752c2253a91e3cbb171898b7a7b99dc037021d63743e601
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -c
+      import time; time.sleep(3600)
+    State:          Running
+      Started:      Fri, 18 Dec 2026 15:14:12 +0300
+    Ready:          True
+    Restart Count:  0
+    Limits:
+      cpu:     5
+      memory:  64Mi
+    Requests:
+      cpu:        5
+      memory:     32Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-vlmtv (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-vlmtv:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age   From               Message
+  ----     ------            ----  ----               -------
+  Warning  FailedScheduling  117s  default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Insufficient cpu.
+  Normal   Scheduled         101s  default-scheduler  Successfully assigned vacancies-lab5/cpu-waiter to vacancies-lab5-control-plane
+  Normal   Pulled            100s  kubelet            Container image "vacancies-lab5:latest" already present on machine and can be accessed by the pod
+  Normal   Created           100s  kubelet            Container created
+  Normal   Started           100s  kubelet            Container started
+LAST SEEN   TYPE     REASON      OBJECT           MESSAGE
+101s        Normal   Preempted   pod/cpu-holder   Preempted by pod cf081960-e739-4842-9f59-f4ace6c75d3d on node vacancies-lab5-control-plane
+LAST SEEN   TYPE      REASON             OBJECT           MESSAGE
+101s        Warning   FailedScheduling   pod/cpu-high     0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node vacancies-lab5-control-plane, preempting 1 victims
+117s        Warning   FailedScheduling   pod/cpu-waiter   0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Insufficient cpu.

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata: {name: cpu-holder, namespace: vacancies-lab5}
+spec:
+  priorityClassName: lab5-low
+  terminationGracePeriodSeconds: 0
+  containers:
+  - name: wait
+    image: vacancies-lab5:latest
+    imagePullPolicy: IfNotPresent
+    command: [python, -c, 'import time; time.sleep(3600)']
+    resources:
+      requests: {cpu: '16', memory: 32Mi}
+      limits: {cpu: '16', memory: 64Mi}

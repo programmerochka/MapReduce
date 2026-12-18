@@ -1,0 +1,17 @@
+.git
+.venv
+.idea
+__pycache__
+*.csv
+*.ipynb
+*.pdf
+*.jpg
+*.png
+mr_work
+duckdb_work
+checks_work
+lab4_zookeeper
+lab5_kubernetes/tools
+lab5_kubernetes/logs
+lab5_kubernetes/results
+lab5_kubernetes/screenshots
