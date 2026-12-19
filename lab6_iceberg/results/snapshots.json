@@ -1,0 +1,16 @@
+[
+  {
+    "committed_at": "2026-12-19 11:18:21.427000",
+    "snapshot_id": 2730636068660327044,
+    "parent_id": null,
+    "operation": "append",
+    "records": "227451"
+  },
+  {
+    "committed_at": "2026-12-19 11:18:29.896000",
+    "snapshot_id": 8154865963278271167,
+    "parent_id": 2730636068660327044,
+    "operation": "overwrite",
+    "records": "227451"
+  }
+]

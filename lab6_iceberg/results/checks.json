@@ -1,0 +1,14 @@
+[
+  {
+    "vacancies": 18943,
+    "paid": 10301,
+    "skilled": 12409,
+    "both": 7031,
+    "missing": 0,
+    "duplicates": 0,
+    "bad_date": 0,
+    "bad_skills": 0,
+    "extreme": 17,
+    "bad_net": 0
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "table": "hh.silver",
+    "ref": "main",
+    "snapshot": 1305148791358076778,
+    "files": 10,
+    "rows": 18943
+  },
+  {
+    "table": "hh.gold",
+    "ref": "main",
+    "snapshot": 8154865963278271167,
+    "files": 8,
+    "rows": 227451
+  },
+  {
+    "table": "hh.gold",
+    "ref": "hw3",
+    "snapshot": 2730636068660327044,
+    "files": 8,
+    "rows": 227451
+  }
+]

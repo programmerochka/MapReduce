@@ -1,0 +1,23 @@
+[
+  {
+    "k": 1,
+    "stacks": 2181,
+    "occurrences": 68363,
+    "medians": 122,
+    "total": 15742805.0
+  },
+  {
+    "k": 2,
+    "stacks": 30224,
+    "occurrences": 231925,
+    "medians": 618,
+    "total": 82114972.0
+  },
+  {
+    "k": 3,
+    "stacks": 195046,
+    "occurrences": 694183,
+    "medians": 1234,
+    "total": 166839902.0
+  }
+]

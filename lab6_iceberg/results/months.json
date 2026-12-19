@@ -1,0 +1,52 @@
+[
+  {
+    "month": "2023-12",
+    "vacancies": 1331,
+    "paid": 754
+  },
+  {
+    "month": "2024-01",
+    "vacancies": 1223,
+    "paid": 655
+  },
+  {
+    "month": "2024-02",
+    "vacancies": 2227,
+    "paid": 1275
+  },
+  {
+    "month": "2024-03",
+    "vacancies": 2666,
+    "paid": 1385
+  },
+  {
+    "month": "2024-04",
+    "vacancies": 941,
+    "paid": 472
+  },
+  {
+    "month": "2024-05",
+    "vacancies": 1504,
+    "paid": 891
+  },
+  {
+    "month": "2024-06",
+    "vacancies": 1246,
+    "paid": 764
+  },
+  {
+    "month": "2024-07",
+    "vacancies": 2022,
+    "paid": 1089
+  },
+  {
+    "month": "2024-08",
+    "vacancies": 3247,
+    "paid": 1675
+  },
+  {
+    "month": "2024-09",
+    "vacancies": 2536,
+    "paid": 1341
+  }
+]

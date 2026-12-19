@@ -1,0 +1,26 @@
+[
+  {
+    "k": 1,
+    "stacks": 2181,
+    "old_count": 122,
+    "new_count": 273,
+    "added": 151,
+    "errors": 0
+  },
+  {
+    "k": 2,
+    "stacks": 30224,
+    "old_count": 618,
+    "new_count": 1899,
+    "added": 1281,
+    "errors": 0
+  },
+  {
+    "k": 3,
+    "stacks": 195046,
+    "old_count": 1234,
+    "new_count": 5701,
+    "added": 4467,
+    "errors": 0
+  }
+]

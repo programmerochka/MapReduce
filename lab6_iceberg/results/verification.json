@@ -1,0 +1,26 @@
+[
+  {
+    "k": 1,
+    "stacks": 2181,
+    "occurrences": 68363,
+    "paid": 40486,
+    "median_sum": 15742805.0,
+    "differences": 0
+  },
+  {
+    "k": 2,
+    "stacks": 30224,
+    "occurrences": 231925,
+    "paid": 143228,
+    "median_sum": 82114972.0,
+    "differences": 0
+  },
+  {
+    "k": 3,
+    "stacks": 195046,
+    "occurrences": 694183,
+    "paid": 444603,
+    "median_sum": 166839902.0,
+    "differences": 0
+  }
+]

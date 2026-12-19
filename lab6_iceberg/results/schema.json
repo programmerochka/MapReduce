@@ -1,0 +1,117 @@
+[
+  {
+    "col_name": "source",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "vacancy_id",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "status",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "snapshot_date",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "published_at",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "area",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "employer_id",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "employer_inn",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "employer_ogrn",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "employer_name",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "name",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "role",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "sphere",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "salary_from",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "salary_to",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "currency",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "gross",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "experience",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "schedule",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "employment",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "key_skills",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "description",
+    "data_type": "string",
+    "comment": null
+  },
+  {
+    "col_name": "url",
+    "data_type": "string",
+    "comment": null
+  }
+]
