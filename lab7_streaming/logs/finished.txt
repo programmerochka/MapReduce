@@ -1,0 +1,5 @@
+
+Consumer group 'grade-1c' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+grade-1c        vacancies       0          150             150             0               -               -               -

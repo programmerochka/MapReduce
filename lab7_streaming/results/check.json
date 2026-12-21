@@ -1,0 +1,10 @@
+{
+  "table": "hh.answers",
+  "sent": 150,
+  "rows": 150,
+  "unique": 150,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "snapshots": 30
+}

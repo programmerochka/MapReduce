@@ -1,0 +1,3 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+grade-1c        vacancies       0          93              150             57              rdkafka-7eea54b8-2f1d-4a02-b41d-3e79c4f6a690 /172.24.0.3     rdkafka

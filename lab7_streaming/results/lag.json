@@ -1,0 +1,222 @@
+[
+  {
+    "time": "2026-12-21T14:11:54.095+00:00",
+    "phase": "running",
+    "seconds": 1.276,
+    "end": 150,
+    "offset": 0,
+    "lag": 150,
+    "iceberg": 0,
+    "pending": 150
+  },
+  {
+    "time": "2026-12-21T14:12:04.150+00:00",
+    "phase": "running",
+    "seconds": 11.331,
+    "end": 150,
+    "offset": 9,
+    "lag": 141,
+    "iceberg": 5,
+    "pending": 145
+  },
+  {
+    "time": "2026-12-21T14:12:14.147+00:00",
+    "phase": "running",
+    "seconds": 21.328,
+    "end": 150,
+    "offset": 19,
+    "lag": 131,
+    "iceberg": 15,
+    "pending": 135
+  },
+  {
+    "time": "2026-12-21T14:12:24.138+00:00",
+    "phase": "running",
+    "seconds": 31.316,
+    "end": 150,
+    "offset": 29,
+    "lag": 121,
+    "iceberg": 25,
+    "pending": 125
+  },
+  {
+    "time": "2026-12-21T14:12:34.163+00:00",
+    "phase": "running",
+    "seconds": 41.341,
+    "end": 150,
+    "offset": 39,
+    "lag": 111,
+    "iceberg": 35,
+    "pending": 115
+  },
+  {
+    "time": "2026-12-21T14:12:44.143+00:00",
+    "phase": "running",
+    "seconds": 51.321,
+    "end": 150,
+    "offset": 49,
+    "lag": 101,
+    "iceberg": 45,
+    "pending": 105
+  },
+  {
+    "time": "2026-12-21T14:12:54.148+00:00",
+    "phase": "running",
+    "seconds": 61.323,
+    "end": 150,
+    "offset": 59,
+    "lag": 91,
+    "iceberg": 55,
+    "pending": 95
+  },
+  {
+    "time": "2026-12-21T14:13:04.119+00:00",
+    "phase": "running",
+    "seconds": 71.295,
+    "end": 150,
+    "offset": 69,
+    "lag": 81,
+    "iceberg": 65,
+    "pending": 85
+  },
+  {
+    "time": "2026-12-21T14:13:09.739+00:00",
+    "phase": "stopped",
+    "seconds": 76.915,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 70,
+    "pending": 80
+  },
+  {
+    "time": "2026-12-21T14:13:39.732+00:00",
+    "phase": "pause",
+    "seconds": 106.914,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 75,
+    "pending": 75
+  },
+  {
+    "time": "2026-12-21T14:14:09.733+00:00",
+    "phase": "pause",
+    "seconds": 136.914,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 75,
+    "pending": 75
+  },
+  {
+    "time": "2026-12-21T14:14:39.738+00:00",
+    "phase": "pause",
+    "seconds": 166.915,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 75,
+    "pending": 75
+  },
+  {
+    "time": "2026-12-21T14:15:09.742+00:00",
+    "phase": "pause",
+    "seconds": 196.915,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 75,
+    "pending": 75
+  },
+  {
+    "time": "2026-12-21T14:15:09.752+00:00",
+    "phase": "resumed",
+    "seconds": 196.925,
+    "end": 150,
+    "offset": 75,
+    "lag": 75,
+    "iceberg": 75,
+    "pending": 75
+  },
+  {
+    "time": "2026-12-21T14:15:19.770+00:00",
+    "phase": "resumed",
+    "seconds": 206.941,
+    "end": 150,
+    "offset": 83,
+    "lag": 67,
+    "iceberg": 80,
+    "pending": 70
+  },
+  {
+    "time": "2026-12-21T14:15:29.774+00:00",
+    "phase": "resumed",
+    "seconds": 216.944,
+    "end": 150,
+    "offset": 93,
+    "lag": 57,
+    "iceberg": 90,
+    "pending": 60
+  },
+  {
+    "time": "2026-12-21T14:15:39.778+00:00",
+    "phase": "resumed",
+    "seconds": 226.949,
+    "end": 150,
+    "offset": 103,
+    "lag": 47,
+    "iceberg": 100,
+    "pending": 50
+  },
+  {
+    "time": "2026-12-21T14:15:49.787+00:00",
+    "phase": "resumed",
+    "seconds": 236.96,
+    "end": 150,
+    "offset": 113,
+    "lag": 37,
+    "iceberg": 110,
+    "pending": 40
+  },
+  {
+    "time": "2026-12-21T14:15:59.801+00:00",
+    "phase": "resumed",
+    "seconds": 246.974,
+    "end": 150,
+    "offset": 123,
+    "lag": 27,
+    "iceberg": 120,
+    "pending": 30
+  },
+  {
+    "time": "2026-12-21T14:16:09.805+00:00",
+    "phase": "resumed",
+    "seconds": 256.978,
+    "end": 150,
+    "offset": 133,
+    "lag": 17,
+    "iceberg": 130,
+    "pending": 20
+  },
+  {
+    "time": "2026-12-21T14:16:19.793+00:00",
+    "phase": "resumed",
+    "seconds": 266.98,
+    "end": 150,
+    "offset": 143,
+    "lag": 7,
+    "iceberg": 140,
+    "pending": 10
+  },
+  {
+    "time": "2026-12-21T14:16:26.831+00:00",
+    "phase": "finished",
+    "seconds": 274.019,
+    "end": 150,
+    "offset": 150,
+    "lag": 0,
+    "iceberg": 150,
+    "pending": 0
+  }
+]

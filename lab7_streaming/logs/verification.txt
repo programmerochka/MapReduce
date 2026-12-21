@@ -1,0 +1,18 @@
+{'table': 'hh.answers', 'sent': 150, 'rows': 150, 'unique': 150, 'duplicates': 0, 'missing': 0, 'extra': 0, 'snapshots': 30}
+{
+  "grade": {
+    "senior": 19,
+    "unknown": 93,
+    "lead": 9,
+    "middle": 9,
+    "junior": 20
+  },
+  "work_format": {
+    "гибрид": 33,
+    "удалённо": 47,
+    "не указано": 55,
+    "офис": 15
+  }
+}
+Snapshot 6012248776460594651
+Columns ['vacancy_id', 'grade', 'work_format', 'model', 'answered_at']

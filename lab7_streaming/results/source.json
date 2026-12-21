@@ -1,0 +1,10 @@
+{
+  "silver_snapshot": 1305148791358076778,
+  "rows": 18943,
+  "source": "Iceberg Bronze",
+  "matched": 18943,
+  "distinct": 12384,
+  "selected": 150,
+  "first": 107278509,
+  "last": 105882239
+}

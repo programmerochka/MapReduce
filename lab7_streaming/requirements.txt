@@ -1,0 +1,3 @@
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+confluent-kafka==2.10.1
+jsonschema==4.24.0
