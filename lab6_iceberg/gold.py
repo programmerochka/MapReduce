@@ -4,24 +4,28 @@ from pyspark.sql import functions as F
 from jobs.mapper import encode_skill
 
 
-@F.udf("array<struct<k:int,stack:string>>")
-def stacks(skills):
-    encoded = [encode_skill(s) for s in skills]
-    return [(k, "|".join(group)) for k in (1, 2, 3) for group in combinations(encoded, k)]
+def make_counts(silver, sizes=(1, 2, 3)):
+    @F.udf("array<struct<k:int,stack:string>>")
+    def stacks(skills):
+        encoded = [encode_skill(s) for s in skills]
+        return [(k, "|".join(group)) for k in sizes for group in combinations(encoded, k)]
 
-
-def calculate(spark, save):
-    sql = spark.sql
-    counts = (spark.table("lake.hh.silver")
-              .select(F.explode(stacks("skills")).alias("entry"), "net")
+    counts = (silver.select(F.explode(stacks("skills")).alias("entry"), "net")
               .groupBy("entry.k", "entry.stack")
               .agg(F.count("*").alias("vacancies"), F.count("net").alias("salaries"),
                    F.median("net").alias("exact_median")).cache())
     counts.createOrReplaceTempView("counts")
+    return counts
 
-    def query(minimum):
-        return f"""SELECT k, stack, vacancies, salaries,
-            CASE WHEN salaries >= {minimum} THEN exact_median END median_net FROM counts"""
+def query(minimum):
+    return f"""SELECT k, stack, vacancies, salaries,
+        CASE WHEN salaries >= {minimum} THEN exact_median END median_net FROM counts"""
+
+
+
+def calculate(spark, save):
+    sql = spark.sql
+    counts = make_counts(spark.table("lake.hh.silver"))
 
     sql("CREATE TABLE lake.hh.gold USING iceberg AS " + query(30))
     gold = spark.table("lake.hh.gold")

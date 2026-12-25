@@ -1,0 +1,15 @@
+== Physical Plan ==
+*(1) Project [k#28, stack#29, vacancies#20L, salaries#21L, CASE WHEN (salaries#21L >= 30) THEN exact_median#22 END AS median_net#68]
++- InMemoryTableScan [exact_median#22, k#28, salaries#21L, stack#29, vacancies#20L]
+      +- InMemoryRelation [k#28, stack#29, vacancies#20L, salaries#21L, exact_median#22], StorageLevel(disk, memory, deserialized, 1 replicas)
+            +- ObjectHashAggregate(keys=[_groupingexpression#32, _groupingexpression#33], functions=[count(1), count(net#15), percentile(net#15, 0.5, 1, 0, 0, false)])
+               +- Exchange hashpartitioning(_groupingexpression#32, _groupingexpression#33, 8), ENSURE_REQUIREMENTS, [plan_id=46]
+                  +- ObjectHashAggregate(keys=[_groupingexpression#32, _groupingexpression#33], functions=[partial_count(1), partial_count(net#15), partial_percentile(net#15, 0.5, 1, 0, 0, false)])
+                     +- *(2) Project [net#15, entry#18.k AS _groupingexpression#32, entry#18.stack AS _groupingexpression#33]
+                        +- *(2) Generate explode(pythonUDF0#34), [net#15], false, [entry#18]
+                           +- *(2) Project [net#15, pythonUDF0#34]
+                              +- BatchEvalPython [stacks(skills#14)#16], [pythonUDF0#34]
+                                 +- *(1) ColumnarToRow
+                                    +- FileScan parquet [skills#14,net#15] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/tmp/tmpplq1ucb0/warehouse/hh/silver/data/published_at_month=202..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,net:double>
+
+
