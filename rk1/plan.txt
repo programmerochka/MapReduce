@@ -10,6 +10,6 @@
                            +- *(2) Project [net#15, pythonUDF0#34]
                               +- BatchEvalPython [stacks(skills#14)#16], [pythonUDF0#34]
                                  +- *(1) ColumnarToRow
-                                    +- FileScan parquet [skills#14,net#15] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/tmp/tmpplq1ucb0/warehouse/hh/silver/data/published_at_month=202..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,net:double>
+                                    +- FileScan parquet [skills#14,net#15] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/tmp/tmpyenl84c2/warehouse/hh/silver/data/published_at_month=202..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,net:double>
 
 
